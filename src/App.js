@@ -4,7 +4,7 @@ function App() {
   const [mensaje, setMensaje] = useState("Cargando...");
 
   useEffect(() => {
-    fetch("https://tqkxurx4ve.execute-api.us-east-1.amazonaws.com/prod/prod")
+fetch("https://tqkxurx4ve.execute-api.us-east-1.amazonaws.com/dev/dev")
       .then(res => res.text())
       .then(data => setMensaje(data))
       .catch(() => setMensaje("Error"));
